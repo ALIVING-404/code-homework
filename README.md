@@ -29,3 +29,5 @@ pip install -r requirements.txt
 - R8：误差分析
 - R9：模型解释
 - R10：可复现验证
+
+- docs/：项目参考文档，scikit‑learn学习资料
